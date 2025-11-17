@@ -36,7 +36,6 @@ A simple and elegant full-stack application for uploading and managing images. U
 
 ```bash
 git clone <your-repo-url>
-cd assignment
 ```
 
 ### 2. Backend Setup
